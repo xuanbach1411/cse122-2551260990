@@ -1,0 +1,63 @@
+/* Trang giới thiệu Công ty Hoa tươi Nhân Ái */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 0 16px;
+    font-family: "Times New Roman", Times, serif;
+    color: #000000;
+}
+
+h1 {
+    margin: 0 0 22px;
+    text-align: center;
+    font-size: 26px;
+    color: #c2185b;
+}
+
+.bocuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+.cot-trai img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+h2.nhan-muc {
+    display: inline-block;
+    margin: 0 0 8px;
+    padding: 4px 10px;
+    background: #ffc0cb;
+    color: #000000;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+ul.ds-vuong {
+    margin: 0 0 18px;
+    padding-left: 22px;
+    list-style-type: square;
+    line-height: 1.9;
+}
+
+ul.ds-tron {
+    margin: 0 0 18px;
+    padding-left: 22px;
+    list-style-type: circle;
+    line-height: 1.9;
+}
+
+p.ban-quyen {
+    margin: 0;
+    text-align: center;
+    color: #0000ee;
+    text-decoration: underline;
+}
