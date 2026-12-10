@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EEF2F5;
+    color: #222222;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+.khung-lien-he {
+    width: 100%;
+    max-width: 640px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.dau-bieu-mau {
+    background-color: #00796B;
+    color: #FFFFFF;
+    padding: 24px 28px;
+}
+
+.dau-bieu-mau h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.dau-bieu-mau p {
+    font-size: 14px;
+    color: #E0F2F1;
+}
+
+.bieu-mau {
+    padding: 26px 28px;
+}
+
+.nhom-truong {
+    margin-bottom: 18px;
+}
+
+.hang-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.bat-buoc {
+    color: #D32F2F;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00796B;
+}
+
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nut {
+    font-size: 14px;
+    font-weight: bold;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #00796B;
+    color: #FFFFFF;
+}
+
+.nut-nhap-lai {
+    background-color: #E2E8F0;
+    color: #334155;
+}
