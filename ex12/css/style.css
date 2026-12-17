@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 48px 16px;
+    min-height: 100vh;
+    font-family: Arial, "Segoe UI", sans-serif;
+    color: #222222;
+    background: url("../images/Nen.gif") repeat;
+}
+
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 14px 20px 22px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+.to-lich {
+    padding: 16px 12px 18px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    text-align: center;
+    font-family: Cambria, Georgia, "Times New Roman", serif;
+}
+
+.to-lich .nam {
+    color: #C62828;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.to-lich .thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.to-lich .ngay {
+    margin: 2px 0;
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.05;
+}
+
+.to-lich .thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.chao {
+    margin: 16px 0;
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    font-family: Cambria, Georgia, "Times New Roman", serif;
+}
+
+#form-lich {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 10px;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+}
+
+.o-nhap {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.o-nhap label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #111111;
+}
+
+.o-nhap input {
+    width: 100%;
+    max-width: 72px;
+    padding: 4px;
+    font-family: inherit;
+    font-size: 16px;
+    text-align: center;
+    color: #111111;
+    background-color: #FFFFFF;
+    border: 1px solid #999999;
+    border-radius: 6px;
+}
+
+#form-lich button {
+    width: 58px;
+    padding: 8px 4px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #FFFFFF;
+    background-color: #536E7C;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#form-lich button:hover {
+    background-color: #435A66;
+}
