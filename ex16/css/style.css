@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;
+    font-family: Arial, "Segoe UI", sans-serif;
+    background-color: #f5f3ff;
+    color: #1f2937;
+}
+
+.ung-dung {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: #6d28d9;
+    color: #FFFFFF;
+    padding: 18px 24px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.thanh-nhap input:focus {
+    border-color: #6d28d9;
+    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.15);
+}
+
+.thanh-nhap button {
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    color: #FFFFFF;
+    background-color: #6d28d9;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.thanh-nhap button:hover {
+    background-color: #5b21b6;
+}
+
+.danh-sach {
+    list-style: none;
+    margin: 0;
+    padding: 0 24px;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed #ede9fe;
+}
+
+.o-kiem {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border: 2px solid #c4b5fd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ten-viec {
+    flex: 1;
+    font-size: 15px;
+    line-height: 1.4;
+    cursor: pointer;
+    word-break: break-word;
+}
+
+li.done .o-kiem {
+    background-color: #6d28d9;
+    border-color: #6d28d9;
+}
+
+li.done .o-kiem::after {
+    content: "✓";
+}
+
+li.done .ten-viec {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.nut-xoa {
+    flex-shrink: 0;
+    background-color: #fde2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.nut-xoa:hover {
+    background-color: #fecaca;
+}
+
+.trong {
+    padding: 24px 0;
+    text-align: center;
+    color: #9ca3af;
+    font-style: italic;
+}
+
+.chan-trang {
+    padding: 14px 24px 18px;
+    font-size: 14px;
+    color: #6b7280;
+}
