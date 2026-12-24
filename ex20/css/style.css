@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, "Segoe UI", sans-serif;
+    background-color: #0b0e11;
+    color: #e5e7eb;
+}
+
+.bo-loc-svg {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.khung-anh {
+    width: 680px;
+    max-width: 100%;
+    padding: 32px 24px 26px;
+    background-color: #1c2226;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    text-align: center;
+}
+
+.vung-trung-bay {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 280px;
+    padding: 12px;
+}
+
+#anh-mau {
+    display: block;
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease, -webkit-mask-image 0.35s ease;
+}
+
+.chu-nghe-thuat {
+    margin: 18px 0 0;
+    font-family: Georgia, Cambria, "Times New Roman", serif;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+    background: linear-gradient(90deg, #f59e0b, #fde047, #f59e0b, #b45309);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: 0.5px;
+}
+
+.thanh-nut {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.thanh-nut button {
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: #d1d5db;
+    background-color: #2c353c;
+    border: 1px solid #3f4b54;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.thanh-nut button:hover {
+    background-color: #39444d;
+    color: #ffffff;
+}
+
+.thanh-nut button.active {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #ffffff;
+}
+
+/* 13 hieu ung CSS3 & SVG Filter */
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-fliph {
+    transform: scaleX(-1);
+}
+
+.fx-flipv {
+    transform: scaleY(-1);
+}
+
+.fx-glow {
+    filter: drop-shadow(0 0 14px #facc15) drop-shadow(0 0 24px #f59e0b) brightness(1.1);
+}
+
+.fx-shadow {
+    filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.85));
+}
+
+.fx-bold-shadow {
+    filter: drop-shadow(10px 10px 0 rgba(255, 255, 255, 0.35)) drop-shadow(16px 16px 10px rgba(0, 0, 0, 0.9));
+}
+
+.fx-dropshadow {
+    filter: drop-shadow(8px 10px 8px rgba(13, 110, 253, 0.65));
+}
+
+.fx-blur {
+    filter: blur(4px);
+}
+
+.fx-wave {
+    filter: url(#song);
+}
+
+.fx-mask {
+    -webkit-mask-image: radial-gradient(circle, #000000 50%, transparent 98%);
+    mask-image: radial-gradient(circle, #000000 50%, transparent 98%);
+}
+
+.fx-alpha {
+    filter: opacity(0.45);
+}

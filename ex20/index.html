@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <svg class="bo-loc-svg" aria-hidden="true" width="0" height="0">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.02 0.08" numOctaves="2" result="nhieu" />
+                <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="14" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="khung-anh">
+        <div class="vung-trung-bay">
+            <img id="anh-mau" class="fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </div>
+
+        <div class="thanh-nut" id="thanh-nut">
+            <button type="button" class="active" data-fx="fx-gray">Gray</button>
+            <button type="button" data-fx="fx-xray">Xray</button>
+            <button type="button" data-fx="fx-invert">Invert</button>
+            <button type="button" data-fx="fx-fliph">FlipH</button>
+            <button type="button" data-fx="fx-flipv">FlipV</button>
+            <button type="button" data-fx="fx-glow">Glow</button>
+            <button type="button" data-fx="fx-shadow">Shadow</button>
+            <button type="button" data-fx="fx-bold-shadow">Bold Shadow</button>
+            <button type="button" data-fx="fx-dropshadow">DropShadow</button>
+            <button type="button" data-fx="fx-blur">Blur</button>
+            <button type="button" data-fx="fx-wave">Wave</button>
+            <button type="button" data-fx="fx-mask">Mask</button>
+            <button type="button" data-fx="fx-alpha">Alpha</button>
+        </div>
+    </main>
+
+    <script>
+        const anhMau = document.getElementById('anh-mau');
+        const thanhNut = document.getElementById('thanh-nut');
+        const cacNut = thanhNut.querySelectorAll('button');
+
+        thanhNut.addEventListener('click', function (event) {
+            const nut = event.target.closest('button');
+            if (!nut) {
+                return;
+            }
+            const lopHieuUng = nut.dataset.fx;
+
+            cacNut.forEach(function (item) {
+                item.classList.toggle('active', item === nut);
+            });
+
+            anhMau.className = lopHieuUng;
+        });
+    </script>
+</body>
+</html>
